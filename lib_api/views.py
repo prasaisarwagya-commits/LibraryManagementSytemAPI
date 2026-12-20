@@ -7,7 +7,7 @@ from lib_api.serializer import *
 from .models import *
 
 #importing generics api
-from rest_framework import generics
+from rest_framework import generics, permissions
 from rest_framework.generics import ListCreateAPIView
 
 #import api view
@@ -15,7 +15,7 @@ from rest_framework.views import APIView
 
 
 #importing model view sets.
-from  rest_framework import viewsets
+from  rest_framework import viewsets , permissions
 from rest_framework.routers import DefaultRouter
 
 
@@ -79,6 +79,13 @@ class BookViewSet(viewsets.ModelViewSet):
     queryset = Book.objects.all()
     serializer_class = BookSerializer
 
+
+
+
+class ReviewViewSet(viewsets.ModelViewSet):
+    queryset = Review.objects.all()
+    serializer_class =  ReviewSerializer
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly] # bahira bhako manche haru le pani review padhos bhanera
 
 
 
