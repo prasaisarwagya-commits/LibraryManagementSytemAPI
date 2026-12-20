@@ -1,19 +1,23 @@
 from django.db.models.base import ModelBase
 from django.shortcuts import render,redirect
-from rest_framework.generics import ListCreateAPIView
-from rest_framework.serializers import  *
 from rest_framework.response import  Response
-from rest_framework import generics
+
+
 from lib_api.serializer import *
 from .models import *
+
+#importing generics api
 from rest_framework import generics
+from rest_framework.generics import ListCreateAPIView
 
-
+#import api view
 from rest_framework.views import APIView
+
+
+#importing model view sets.
 from  rest_framework import viewsets
-
-
 from rest_framework.routers import DefaultRouter
+
 
 # Create your views here.
 
