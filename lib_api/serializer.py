@@ -28,5 +28,5 @@ class BookSerializer(serializers.ModelSerializer):
 class ReviewSerializer(serializers.ModelSerializer):
     class Meta:
         model = Review
-        fields = '__al__'
-        read_only_fields = ['user', ]
+        fields = '__all__'
+        read_only_fields = ['user']

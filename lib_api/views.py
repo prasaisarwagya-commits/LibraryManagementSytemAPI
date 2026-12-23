@@ -85,8 +85,9 @@ class BookViewSet(viewsets.ModelViewSet):
 class ReviewViewSet(viewsets.ModelViewSet):
     queryset = Review.objects.all()
     serializer_class =  ReviewSerializer
-    permission_classes = [permissions.IsAuthenticatedOrReadOnly] # bahira bhako manche haru le pani review padhos bhanera
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
 
 
-
+    def perform_create(self,serializer):
+        serializer.save(user = self.request.user)
 

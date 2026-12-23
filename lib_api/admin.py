@@ -54,3 +54,7 @@ class LoanAdmin(admin.ModelAdmin):
     list_editable = ('status',)
     readonly_fields = ('borrowed_on',)
     inlines = (LoanItemInline,)
+
+
+
+

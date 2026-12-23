@@ -6,6 +6,7 @@ from lib_api.views import *
 router = DefaultRouter()
 router.register('books',BookViewSet)
 router.register('shelf', ShelfViewSet)
+router.register('review' , ReviewViewSet)
 
 
 urlpatterns = [
