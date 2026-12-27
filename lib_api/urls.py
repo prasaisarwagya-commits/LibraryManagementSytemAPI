@@ -8,6 +8,8 @@ router.register('books',BookViewSet)
 router.register('shelf', ShelfViewSet)
 router.register('review' , ReviewViewSet)
 
+router.register('loans', LoanViewSet)
+
 
 urlpatterns = [
 
@@ -21,6 +23,8 @@ urlpatterns = [
 
 
   path ("",include(router.urls)),
+
+
 
 
 

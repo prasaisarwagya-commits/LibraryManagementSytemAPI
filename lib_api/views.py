@@ -91,3 +91,12 @@ class ReviewViewSet(viewsets.ModelViewSet):
     def perform_create(self,serializer):
         serializer.save(user = self.request.user)
 
+
+class LoanViewSet(viewsets.ModelViewSet):
+    queryset = Loan.objects.all()
+    serializer_class = LoanSerializer
+    permission_classes = [permissions.IsAuthenticated]
+
+    def perform_create(self, serializer):
+        serializer.save(user=self.request.user)
+
